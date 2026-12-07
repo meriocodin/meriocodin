@@ -1,38 +1,55 @@
-# Hi, I'm an aspiring Python & AI Developer 👋
+# Hi, I'm merio 👋
 
-I'm a high-school student from Romania interested in software development, artificial intelligence, and building technology that solves real-world problems.
+### Student Developer | Python | AI & Machine Learning
 
-### Currently learning
+I'm interested in software engineering, artificial intelligence, and building practical technology.
+
+Currently focused on strengthening my Python foundations, exploring machine learning, and developing projects that solve real problems.
+
+---
+
+### 🛠️ Technologies & Learning
+
+**Currently working with**
 - Python
+- Git & GitHub
+- File handling and CSV
+- Data structures and algorithms
+
+**Exploring next**
 - NumPy & Pandas
 - Data analysis and visualization
-- Machine Learning with Scikit-learn
-- Git and collaborative development
+- Scikit-learn
+- Backend development
+- Machine Learning
 
-### Open to collaboration 🤝
+---
 
-I'm looking to connect with developers who enjoy building projects, exchanging knowledge, and helping each other improve.
+### 🚀 Projects
 
-I'm still early in my programming journey, so I'm particularly interested in collaborating with someone more experienced who is willing to share knowledge while working on real projects together.
+| Project | Description | Technology |
+|---|---|---|
+| [World Capitals Quiz](https://github.com/meriocodin/World-Capitals-Quiz) | Interactive geography quiz with randomized questions and scoring | Python |
+| [Number Guessing Game](https://github.com/meriocodin/Second-python-project) | Number guessing game with randomized answers | Python |
+| [Neighbour Guessing Game](https://github.com/meriocodin/Super-cool-neighbor-guessing-game.) | A simple interactive guessing game | Python |
 
-I can contribute research, testing, documentation, Python development, and a willingness to learn.
+More projects coming as I continue learning and building.
 
-### Interests
-Python • Artificial Intelligence • Machine Learning • Automation • SaaS • Software Engineering
+---
 
-**Always learning. Always building.**
+### 🎯 Current Focus
 
-<!--
-**meriocodin/meriocodin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- Improving Python problem-solving skills
+- Preparing for AI and Machine Learning competitions
+- Learning software engineering fundamentals
+- Building practical applications
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🤝 Collaboration
+
+Open to collaborating on Python projects, learning from other developers, and contributing to interesting ideas.
+
+---
+
+**Learning by building. Improving through iteration.**
